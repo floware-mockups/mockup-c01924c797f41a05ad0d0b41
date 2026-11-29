@@ -1,0 +1,254 @@
+{
+  "title": "Registro presenze del laboratorio",
+  "description": "Consultazione e annotazione delle presenze, degli orari e delle attività svolte nel laboratorio didattico.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze-laboratorio",
+      "title": "Presenze",
+      "description": "Registro delle entrate, delle uscite e delle attività del laboratorio.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "Presenti in laboratorio",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Lumo",
+          "09:00",
+          "10:30",
+          "Esperimenti con carta"
+        ],
+        [
+          "12/05/2026",
+          "Vela",
+          "09:05",
+          "11:00",
+          "Modellazione di forme"
+        ],
+        [
+          "12/05/2026",
+          "Nubi",
+          "09:10",
+          "10:45",
+          "Osservazione delle ombre"
+        ],
+        [
+          "13/05/2026",
+          "Lumo",
+          "14:00",
+          "15:30",
+          "Costruzione di un ponte"
+        ],
+        [
+          "13/05/2026",
+          "Vela",
+          "14:05",
+          "15:00",
+          "Disegno di mappe"
+        ],
+        [
+          "13/05/2026",
+          "Nubi",
+          "14:10",
+          "15:20",
+          "Misure con oggetti"
+        ],
+        [
+          "14/05/2026",
+          "Lumo",
+          "10:00",
+          "11:30",
+          "Raccolta di suoni"
+        ],
+        [
+          "14/05/2026",
+          "Vela",
+          "10:05",
+          "11:15",
+          "Composizione di colori"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ]
+    },
+    {
+      "id": "attivita-laboratorio",
+      "title": "Attività svolte",
+      "description": "Elenco delle attività annotate durante gli incontri del laboratorio.",
+      "metrics": [
+        {
+          "label": "Attività annotate",
+          "value": "8"
+        },
+        {
+          "label": "Giornate interessate",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Durata",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Esperimenti con carta",
+          "Lumo",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Modellazione di forme",
+          "Vela",
+          "115 min",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Osservazione delle ombre",
+          "Nubi",
+          "95 min",
+          "In corso"
+        ],
+        [
+          "13/05/2026",
+          "Costruzione di un ponte",
+          "Lumo",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "13/05/2026",
+          "Disegno di mappe",
+          "Vela",
+          "55 min",
+          "Completata"
+        ],
+        [
+          "13/05/2026",
+          "Misure con oggetti",
+          "Nubi",
+          "70 min",
+          "Da rivedere"
+        ],
+        [
+          "14/05/2026",
+          "Raccolta di suoni",
+          "Lumo",
+          "90 min",
+          "In corso"
+        ],
+        [
+          "14/05/2026",
+          "Composizione di colori",
+          "Vela",
+          "70 min",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Durata",
+        "Esito"
+      ]
+    },
+    {
+      "id": "partecipanti-laboratorio",
+      "title": "Partecipanti",
+      "description": "Elenco dei partecipanti e riepilogo della loro attività nel laboratorio.",
+      "metrics": [
+        {
+          "label": "Partecipanti registrati",
+          "value": "6"
+        },
+        {
+          "label": "Presenze totali",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Partecipante",
+        "Gruppo",
+        "Presenze",
+        "Ultima attività",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Lumo",
+          "Orizzonte",
+          "3",
+          "Raccolta di suoni",
+          "Attivo"
+        ],
+        [
+          "Vela",
+          "Orizzonte",
+          "3",
+          "Composizione di colori",
+          "Attivo"
+        ],
+        [
+          "Nubi",
+          "Orizzonte",
+          "2",
+          "Misure con oggetti",
+          "Attivo"
+        ],
+        [
+          "Rillo",
+          "Scintilla",
+          "0",
+          "—",
+          "In attesa"
+        ],
+        [
+          "Timo",
+          "Scintilla",
+          "0",
+          "—",
+          "In attesa"
+        ],
+        [
+          "Soli",
+          "Scintilla",
+          "0",
+          "—",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Partecipante",
+        "Gruppo",
+        "Presenze",
+        "Ultima attività",
+        "Stato"
+      ]
+    }
+  ]
+}
